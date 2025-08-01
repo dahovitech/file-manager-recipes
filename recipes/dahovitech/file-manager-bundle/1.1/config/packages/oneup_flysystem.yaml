@@ -1,0 +1,16 @@
+# Configuration pour le bundle dahovitech/file-manager-bundle
+oneup_flysystem:
+    adapters:
+        default_adapter:
+            local:
+                location: '%kernel.cache_dir%/flysystem'
+        local_storage_adapter:
+            local:
+                location: '%kernel.project_dir%/public/uploads'
+    filesystems:
+        default_filesystem:
+            adapter: default_adapter
+            alias: League\Flysystem\Filesystem
+        local_storage_filesystem:
+            adapter: local_storage_adapter
+

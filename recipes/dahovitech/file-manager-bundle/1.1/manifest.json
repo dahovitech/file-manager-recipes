@@ -1,0 +1,27 @@
+{
+    "bundles": {
+        "Dahovitech\\FileManagerBundle\\FileManagerBundle": ["all"]
+    },
+    "copy-from-recipe": {
+        "config/": "%CONFIG_DIR%/"
+    },
+    "gitignore": [
+        "/public/uploads/"
+    ],
+    "env": {
+        "FILE_MANAGER_STORAGE_PATH": "%kernel.project_dir%/public/uploads"
+    },
+    "post-install-output": [
+        "<bg=blue;fg=white>              </bg>",
+        "<bg=blue;fg=white> File Manager </bg>",
+        "<bg=blue;fg=white>              </bg>",
+        "",
+        "  • Configuration files have been created in <comment>config/packages/</comment>",
+        "  • Upload directory will be created at <comment>public/uploads/</comment>",
+        "  • Run <comment>mkdir -p public/uploads</comment> to create the upload directory",
+        "  • Make sure the upload directory is writable by the web server",
+        "",
+        "  Read the documentation at <comment>https://github.com/dahovitech/file-manager-bundle</comment>"
+    ]
+}
+
